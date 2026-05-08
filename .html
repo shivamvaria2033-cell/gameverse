@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameVerse - Ultimate Gaming Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <a href="https://gameverse.org"></a>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0b0f;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.8);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #1e1e1e;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#00ffe1;
+    text-shadow:0 0 10px #00ffe1;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#00ffe1;
+}
+
+.btn{
+    padding:12px 28px;
+    background:#00ffe1;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #00ffe1;
+}
+
+/* HERO SECTION */
+
+.hero{
+    width:100%;
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:120px 8%;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:75px;
+    line-height:1.1;
+    margin-bottom:20px;
+    color:#00ffe1;
+}
+
+.hero-content p{
+    font-size:20px;
+    color:#d9d9d9;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.secondary-btn{
+    padding:12px 28px;
+    border:2px solid #00ffe1;
+    color:#00ffe1;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.secondary-btn:hover{
+    background:#00ffe1;
+    color:black;
+}
+
+/* STATS */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    padding:80px 8%;
+    background:#111118;
+}
+
+.stat-box{
+    background:#181820;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.stat-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(0,255,225,0.3);
+}
+
+.stat-box h2{
+    font-size:50px;
+    color:#00ffe1;
+    margin-bottom:10px;
+}
+
+/* GAMES SECTION */
+
+.games{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:50px;
+    color:#00ffe1;
+}
+
+.section-title p{
+    color:#c9c9c9;
+    margin-top:15px;
+}
+
+.games-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.game-card{
+    background:#181820;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    position:relative;
+}
+
+.game-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 25px rgba(0,255,225,0.3);
+}
+
+.game-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.game-info{
+    padding:25px;
+}
+
+.game-info h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.game-info p{
+    color:#c7c7c7;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.game-tags{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.tag{
+    background:#00ffe1;
+    color:black;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* TOURNAMENT SECTION */
+
+.tournament{
+    padding:100px 8%;
+    background:#111118;
+}
+
+.tournament-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:40px;
+    align-items:center;
+}
+
+.tournament img{
+    width:100%;
+    border-radius:20px;
+}
+
+.tournament-content h2{
+    font-size:50px;
+    color:#00ffe1;
+    margin-bottom:20px;
+}
+
+.tournament-content p{
+    line-height:1.9;
+    color:#d0d0d0;
+    margin-bottom:25px;
+}
+
+/* STREAMERS */
+
+.streamers{
+    padding:100px 8%;
+}
+
+.streamer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.streamer-card{
+    background:#181820;
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.streamer-card:hover{
+    transform:translateY(-10px);
+}
+
+.streamer-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:4px solid #00ffe1;
+}
+
+.streamer-card h3{
+    margin-bottom:10px;
+}
+
+.streamer-card p{
+    color:#cfcfcf;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+    padding:100px 8%;
+    background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+}
+
+.newsletter h2{
+    font-size:50px;
+    color:#00ffe1;
+    margin-bottom:20px;
+}
+
+.newsletter p{
+    max-width:700px;
+    margin:auto;
+    color:#ddd;
+    margin-bottom:30px;
+    line-height:1.8;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.newsletter input{
+    padding:15px 20px;
+    width:350px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+}
+
+.newsletter button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#00ffe1;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#050505;
+    padding:70px 8% 30px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.footer-box h3{
+    color:#00ffe1;
+    margin-bottom:20px;
+}
+
+.footer-box p,
+.footer-box a{
+    color:#c9c9c9;
+    text-decoration:none;
+    line-height:2;
+}
+
+.footer-bottom{
+    border-top:1px solid #1f1f1f;
+    padding-top:20px;
+    text-align:center;
+    color:#aaa;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:220px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .section-title h2,
+    .newsletter h2,
+    .tournament-content h2{
+        font-size:35px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="navbar">
+
+        <div class="logo">GameVerse</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#tournament">Tournaments</a>
+            <a href="#streamers">Streamers</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#" class="btn">Join Now</a>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>LEVEL UP YOUR GAMING EXPERIENCE</h1>
+
+        <p>
+            Explore trending games, join global tournaments,
+            stream with top gamers, and become part of the
+            biggest gaming community online.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn">Start Playing</a>
+            <a href="#" class="secondary-btn">Watch Trailer</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>15M+</h2>
+        <p>Active Players</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>250+</h2>
+        <p>Gaming Tournaments</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>500+</h2>
+        <p>Popular Games</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Live Streaming</p>
+    </div>
+
+</section>
+
+<!-- GAMES -->
+
+<section class="games" id="games">
+
+    <div class="section-title">
+        <h2>Trending Games</h2>
+        <p>Discover the most popular games played worldwide.</p>
+    </div>
+
+    <div class="games-grid">
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="game-info">
+
+                <h3>Cyber Strike</h3>
+
+                <p>
+                    Battle futuristic enemies and dominate the cyber world
+                    with advanced weapons and elite missions.
+                </p>
+
+                <div class="game-tags">
+                    <span class="tag">Action</span>
+                    <span class="tag">Multiplayer</span>
+                    <span class="tag">FPS</span>
+                </div>
+
+                <a href="#" class="btn">Play Now</a>
+
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="game-info">
+
+                <h3>Racing Thunder</h3>
+
+                <p>
+                    Experience high-speed racing with realistic tracks,
+                    stunning cars, and multiplayer championships.
+                </p>
+
+                <div class="game-tags">
+                    <span class="tag">Racing</span>
+                    <span class="tag">Sports</span>
+                    <span class="tag">Online</span>
+                </div>
+
+                <a href="#" class="btn">Play Now</a>
+
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop">
+
+            <div class="game-info">
+
+                <h3>Battle Arena</h3>
+
+                <p>
+                    Team up with players worldwide and survive intense
+                    battle royale action in real time.
+                </p>
+
+                <div class="game-tags">
+                    <span class="tag">Battle Royale</span>
+                    <span class="tag">Shooter</span>
+                    <span class="tag">Esports</span>
+                </div>
+
+                <a href="#" class="btn">Play Now</a>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TOURNAMENT -->
+
+<section class="tournament" id="tournament">
+
+    <div class="tournament-container">
+
+        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="tournament-content">
+
+            <h2>Global Esports Tournament 2026</h2>
+
+            <p>
+                Join the biggest esports tournament of the year and compete
+                against elite players worldwide. Win exciting rewards,
+                sponsorships, and international recognition.
+            </p>
+
+            <p>
+                Registration is now open for solo players and professional teams.
+            </p>
+
+            <a href="#" class="btn">Register Tournament</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STREAMERS -->
+
+<section class="streamers" id="streamers">
+
+    <div class="section-title">
+        <h2>Top Streamers</h2>
+        <p>Meet the most popular gaming creators in our community.</p>
+    </div>
+
+    <div class="streamer-grid">
+
+        <div class="streamer-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <h3>ShadowX</h3>
+            <p>FPS & Battle Royale Pro Streamer</p>
+        </div>
+
+        <div class="streamer-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+            <h3>LunaPlayz</h3>
+            <p>Racing & Adventure Gamer</p>
+        </div>
+
+        <div class="streamer-card">
+            <img src="https://randomuser.me/api/portraits/men/85.jpg">
+            <h3>DragonYT</h3>
+            <p>Esports Champion & Content Creator</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter" id="contact">
+
+    <h2>Join Our Gaming Community</h2>
+
+    <p>
+        Subscribe to receive gaming news, tournament updates,
+        exclusive rewards, and latest game releases directly in your inbox.
+    </p>
+
+    <form>
+
+        <input type="email" placeholder="Enter your email">
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-box">
+            <h3>GameVerse</h3>
+            <p>
+                The ultimate destination for gamers, streamers,
+                and esports fans around the world.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a><br>
+            <a href="#">Games</a><br>
+            <a href="#">Tournament</a><br>
+            <a href="#">Live Streams</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Support</h3>
+            <a href="#">Help Center</a><br>
+            <a href="#">Privacy Policy</a><br>
+            <a href="#">Terms & Conditions</a><br>
+            <a href="#">Contact Support</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <p>Instagram: <a href="https://www.instagram.com/itzz_shivam3_/" target="_blank">@itzz_shivam3_</a></p>
+            <p>YouTube: <a href="https://www.youtube.com/@Shivamsworld2703/" target="_blank">@Shivamsworld2703</a></p>
+            <p>Discord: <a href="https://discord.com/channels/@me/" target="_blank">@me</a></p>
+            <p>Twitch</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 GameVerse. All Rights Reserved.
+    </div>
+
+</footer>
+
+</body>
+</html>
